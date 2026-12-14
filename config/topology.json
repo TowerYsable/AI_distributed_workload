@@ -1,0 +1,10 @@
+{
+  "world": 128,
+  "leaf_size": 16,
+  "spine_count": 8,
+  "host_rate_bps": 100000000000,
+  "propagation_one_way_s": 0.000002,
+  "pg": 3,
+  "base_time_s": 2.0,
+  "default_duration_s": 0.002
+}

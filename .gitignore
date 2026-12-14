@@ -1,0 +1,14 @@
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Generated campaign outputs (regenerate with generators/run_all.py)
+data/output/synthetic/
+data/output/trace_driven/
+data/output/manifests/
+data/output/drain_failures/
+runs/
+
+# Local/OS files
+.DS_Store
+*.tmp

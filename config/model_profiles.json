@@ -1,0 +1,21 @@
+{
+  "_comment": "KV bytes/token = 2 (K and V) * layers * hidden_dim * dtype_bytes. One Mooncake block = 512 tokens. Physical sizes are model-true; calibrated mode rescales to testbed flow sizes.",
+  "dtype_bytes": 2,
+  "kv_factor": 2,
+  "block_tokens": 512,
+  "profiles": {
+    "DeepSeek-671B": {
+      "layers": 128,
+      "hidden_dim": 8192
+    },
+    "Meta-Llama-3-70B": {
+      "layers": 80,
+      "hidden_dim": 8192
+    },
+    "Meta-Llama-3-8B": {
+      "layers": 32,
+      "hidden_dim": 4096
+    }
+  },
+  "default_profile": "DeepSeek-671B"
+}

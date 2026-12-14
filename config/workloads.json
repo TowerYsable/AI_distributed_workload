@@ -1,0 +1,58 @@
+{
+  "loads": [
+    0.3,
+    0.5,
+    0.7,
+    0.9
+  ],
+  "seeds": [
+    10,
+    11,
+    12
+  ],
+  "duration_s": 0.002,
+  "synthetic": {
+    "rdma_write_incast": {
+      "family": "incast",
+      "fanin": 16,
+      "flow_size_bytes": 262144
+    },
+    "kv_hot_prefix": {
+      "family": "kvcache",
+      "scenario": "kv_hot_prefix_affinity",
+      "fanin": 8
+    },
+    "kv_hit_fetch": {
+      "family": "kvcache",
+      "scenario": "kv_hit_fetch_fanin",
+      "fanin": 16
+    },
+    "kv_mixed": {
+      "family": "kvcache",
+      "scenario": "kv_mixed_pd_shard_straggler",
+      "fanin": 8
+    },
+    "kv_miss_store": {
+      "family": "kvcache",
+      "scenario": "kv_miss_store_fetch",
+      "fanin": 8
+    }
+  },
+  "trace_driven": {
+    "default_trace": "toolagent_trace.jsonl",
+    "hot_block_quantile": 0.9,
+    "fanin": 8,
+    "request_size_bytes": 1024,
+    "calibrated_response_target_bytes": 262144,
+    "request_gap_s": 4e-06,
+    "store_ready_gap_s": 2.8e-05,
+    "store_fetch_gap_s": 3.2e-05,
+    "gap_quantile_clip": 0.95,
+    "kv_workloads": [
+      "kv_hot_prefix",
+      "kv_hit_fetch",
+      "kv_mixed",
+      "kv_miss_store"
+    ]
+  }
+}

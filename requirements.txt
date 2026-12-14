@@ -1,0 +1,5 @@
+# gen_workload uses the Python standard library only (Python >= 3.8).
+# The code keeps 3.8 syntax compatibility for the simulation container
+# (cw-sim:sigcomm23ae2 ships Python 3.8.10); no third-party package is
+# required to generate workloads or run unittest.
+# pytest is optional: `python3 -m pytest tests/` works as a test runner too.

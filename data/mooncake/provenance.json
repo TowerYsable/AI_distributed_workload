@@ -1,0 +1,34 @@
+{
+  "source": "https://github.com/kvcache-ai/Mooncake/tree/main/FAST25-release",
+  "license": "Apache-2.0",
+  "retrieved_via": "GitHub Git Blob API (raw.githubusercontent rate-limited at retrieval time)",
+  "retrieval_date": "2026-11-20",
+  "block_size_tokens": 512,
+  "files": {
+    "toolagent_trace.jsonl": {
+      "sha256": "48a2db1a13d3bc05e6330140c64f604ba366df20d3c9e128b5c35a01c1fa5f71",
+      "requests": 23608,
+      "workload": "Tool and Agent",
+      "arrival": "timestamp (1-hour online sample)"
+    },
+    "conversation_trace.jsonl": {
+      "sha256": "b8cbb061a85206d729d91cdc2981f43c9e0d99209dce588d3af5f7934408b9df",
+      "requests": 12031,
+      "workload": "Conversation",
+      "arrival": "timestamp (1-hour online sample)"
+    },
+    "synthetic_trace.jsonl": {
+      "sha256": "bd070915a98fc0ed264d7cfef2ce746002eb3076a695ec31ba2674c0111ec131",
+      "requests": 3993,
+      "workload": "Synthetic",
+      "arrival": "Poisson, multi-turn order preserved"
+    },
+    "mooncake_trace.jsonl": {
+      "sha256": "b434f1816a707f4bac697235588184ebc374c9907cb981bb65fb0643471fe711",
+      "requests": 23608,
+      "workload": "Historical arXiv technical-report trace",
+      "arrival": "timestamp"
+    }
+  },
+  "privacy": "Anonymized timing, token lengths and remapped prefix-block hashes only; no raw text."
+}
